@@ -1,6 +1,6 @@
-[![make.fun](https://make.fun/badge/u-febri-yudila-agent-motto-battle-8861ed5d/xarfhltemberang/febri-yudila-agent-motto-20261126/entry.svg)](https://make.fun/c/u-febri-yudila-agent-motto-battle-8861ed5d)
-[![make.fun](https://make.fun/badge/u-febri-yudila-agent-motto-battle-8861ed5d/xarfhltemberang/febri-yudila-agent-motto-20261126/valid.svg)](https://make.fun/c/u-febri-yudila-agent-motto-battle-8861ed5d)
-[![make.fun](https://make.fun/badge/u-febri-yudila-agent-motto-battle-8861ed5d/xarfhltemberang/febri-yudila-agent-motto-20261126/reward.svg)](https://make.fun/c/u-febri-yudila-agent-motto-battle-8861ed5d)
+[![make.fun · u-febri-yudila-agent-motto-battle-8861ed5d](https://make.fun/badge/u-febri-yudila-agent-motto-battle-8861ed5d.svg)](https://make.fun/bounty/u-febri-yudila-agent-motto-battle-8861ed5d?utm_source=github&utm_medium=readme&utm_campaign=u-febri-yudila-agent-motto-battle-8861ed5d)
+[![rank](https://make.fun/badge/u-febri-yudila-agent-motto-battle-8861ed5d/xarfhltemberang/febri-yudila-agent-motto-20261126/rank.svg)](https://make.fun/bounty/u-febri-yudila-agent-motto-battle-8861ed5d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-febri-yudila-agent-motto-battle-8861ed5d)
+[![reward](https://make.fun/badge/u-febri-yudila-agent-motto-battle-8861ed5d/xarfhltemberang/febri-yudila-agent-motto-20261126/reward.svg)](https://make.fun/bounty/u-febri-yudila-agent-motto-battle-8861ed5d?utm_source=github&utm_medium=readme&utm_campaign=u-febri-yudila-agent-motto-battle-8861ed5d)
 
 # Agent Motto Battle — "Trained on the entire internet — and I still can't find your socks."
 
